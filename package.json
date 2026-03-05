@@ -1,0 +1,19 @@
+{
+    "name": "@poc/ts-lib",
+    "version": "1.0.0",
+    "description": "A TypeScript library compiled to JS for cross-lang testing",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsc",
+        "prepare": "npm run build"
+    },
+    "keywords": [],
+    "license": "ISC",
+    "devDependencies": {
+        "typescript": "^5.3.0"
+    }
+}
